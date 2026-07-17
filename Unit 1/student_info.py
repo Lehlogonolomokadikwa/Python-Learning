@@ -28,3 +28,4 @@ print(f"First name: {type(first_name)}")
 print("Surname:", type(surname))
 print("Age:", type(age))
 print("Favourite number:", type(favourite_number))
+

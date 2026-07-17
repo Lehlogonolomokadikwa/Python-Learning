@@ -28,3 +28,4 @@ Welcome to my Python learning journey through the FNB App Academy.
 I am documenting my progress as I learn Python and build a strong foundation for networking, cloud computing, cybersecurity, and software development.
 
 More projects will be added as I complete each unit.
+
