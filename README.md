@@ -1,31 +1,105 @@
 # FNB App Academy - Python Learning Journey
 
-Welcome to my Python learning journey through the FNB App Academy.
+Welcome to my Python learning journey through the **FNB App Academy**.
 
-## 📚 Course Progress
+This repository documents my progress as I learn Python from the fundamentals and gradually build the skills required for networking, cloud computing, cybersecurity, automation, and software development.
 
-### ✅ Unit 1: Introduction to Python
+---
 
-#### Practical Tasks
-- Student Info Formatter (`student_info.py`)
+## 🎯 Goals
 
-#### Unit Challenge
-- Concert Ticket Booker (`concert_ticket_booker.py`)
+- Build a strong Python foundation
+- Improve my problem-solving skills
+- Develop clean and readable code
+- Build a professional GitHub portfolio
+- Prepare for internships and graduate programmes
 
-## 🛠️ Skills Learned
+---
 
+# 📚 Course Progress
+
+## ✅ Unit 1 – Introduction to Python
+
+### Topics Covered
+
+- Introduction to Python
 - Variables
-- User Input (`input()`)
-- Data Types (`str`, `int`, `float`)
-- String Methods (`upper()`, `title()`)
+- User Input
+- Data Types
+- Strings
+- Numbers
+- String Methods
 - Arithmetic Operations
 - f-Strings
+
+### Practical Tasks
+
+- ✅ Student Info Formatter
+
+### Unit Challenge
+
+- ✅ Concert Ticket Booker
+
+---
+
+## ✅ Unit 2 – Strings & Numbers
+
+### Topics Covered
+
+- String Manipulation
+- String Methods
+- Numeric Operations
+- Type Conversion
+- Mathematical Functions
+- Formatting Output
+
+### Practical Tasks
+
+- ✅ (Practical Task Name)
+
+### Unit Challenge
+
+- ✅ (Challenge Name)
+
+---
+
+# 🛠 Skills Learned
+
+- Variables
+- User Input
+- Strings
+- Integers
+- Floats
+- String Manipulation
+- Arithmetic Operations
+- Data Types
+- f-Strings
 - Comments
-- Basic Python Program Structure
+- Basic Program Structure
 
-## 🎯 Goal
+---
 
-I am documenting my progress as I learn Python and build a strong foundation for networking, cloud computing, cybersecurity, and software development.
+# 🚀 What's Next?
 
-More projects will be added as I complete each unit.
+- Decision Making (if/elif/else)
+- Loops
+- Functions
+- Lists
+- Dictionaries
+- File Handling
+- Object-Oriented Programming (OOP)
+
+---
+
+## 👨‍💻 Author
+
+**Nolo Mokadikwa**
+
+Aspiring Network Engineer | Cloud & Cybersecurity Enthusiast
+
+Currently studying Diploma in Information Technology (Network Management).
+
+---
+
+Thank you for visiting my repository!
 
